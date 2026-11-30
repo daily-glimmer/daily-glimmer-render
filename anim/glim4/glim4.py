@@ -182,8 +182,8 @@ elif STYLE == "sunny":
     TOP, BOT = lc(PAL[0], (255, 246, 228), .62), lc(PAL[1], (255, 236, 214), .5)
 elif STYLE == "paper":
     TOP, BOT = (243, 236, 222), lc((236, 226, 206), PAL[1], .12)
-elif STYLE == "gouache":   # gemalte, leicht gedämpfte Farben
-    TOP, BOT = lc(PAL[0], (246, 240, 226), .6), lc(PAL[1], (240, 230, 210), .4)
+elif STYLE == "gouache":   # gemalt; seit 30.11.2026 kräftiger (vorher Creme-Anteil .6/.4 -> Bild im Feed zu blass)
+    TOP, BOT = lc(PAL[0], (246, 240, 226), .22), lc(PAL[1], (240, 230, 210), .12)
 else:
     TOP, BOT = PAL
 BG = Image.new("RGBA", (W * S, H * S)); bd = ImageDraw.Draw(BG)
@@ -232,6 +232,7 @@ def gouache_fx(lay1):
     rgb = a[..., :3].astype(np.float32)
     rgb += (255 - rgb) * (.2 * hl)[..., None]
     rgb *= f[..., None]
+    m = rgb.mean(-1, keepdims=True); rgb = m + (rgb - m) * 1.18        # Figuren 18 % satter (30.11.2026)
     A2 = _gblur(A, 1.0) * 255 + GNZ * 55
     A = np.clip((A2 - 128) * 2.5 + 128, 0, 255) * (A > 8)
     return Image.fromarray(np.dstack([np.clip(rgb, 0, 255), A]).astype(np.uint8), "RGBA")
