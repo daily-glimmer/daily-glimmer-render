@@ -1,0 +1,8 @@
+{"out": "out.mp4", "music": "calm", "scenes": [
+ {"img": "s1.jpg", "z": [1.0, 1.1], "cam": [[-14, 8], [14, -6]], "subj": [480, 1000, 300, 520], "snow": true, "head": [[["REINDEER EYES", "W"]], [["CHANGE ", "W"], ["COLOR", "Y"]]]},
+ {"img": "s2.jpg", "z": [1.04, 1.16], "cam": [[10, -10], [-10, 10]], "subj": [580, 780, 260, 200], "glint": true, "head": [[["A MIRROR", "W"]], [["INSIDE THE EYE", "Y"]]]},
+ {"img": "s3.jpg", "z": [1.02, 1.1], "cam": [[-30, 0], [30, 0]], "subj": [560, 1120, 450, 160], "snow": true, "fog": true, "head": [[["MONTHS OF", "W"]], [["DARKNESS", "B"]]]},
+ {"img": "s4.jpg", "z": [1.0, 1.12], "cam": [[0, 10], [0, -12]], "subj": [540, 1100, 350, 450], "snow": true, "glint": true, "head": [[["GOLD ", "Y"], ["TURNS", "W"]], [["DEEP BLUE", "B"]]]},
+ {"img": "s1.jpg", "z": [1.12, 1.24], "cam": [[0, -20], [0, -30]], "subj": [480, 760, 200, 200], "snow": true, "head": [[["SEES MORE", "W"]], [["IN THE DARK", "B"]]]},
+ {"img": "s2.jpg", "z": [1.16, 1.04], "cam": [[-8, 6], [8, -6]], "subj": [580, 780, 260, 200], "glint": true, "head": [[["SUMMER: ", "W"], ["GOLD", "Y"]], [["WINTER: ", "W"], ["BLUE", "B"]]]}
+]}

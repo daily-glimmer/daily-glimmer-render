@@ -1,0 +1,8 @@
+{"out": "out.mp4", "music": "calm", "scenes": [
+ {"img": "s1.jpg", "z": [1.0, 1.1], "cam": [[-14, 6], [14, -6]], "subj": [460, 1060, 300, 520], "sway": true, "motes": true, "head": [[["BROWN TO WHITE", "W"]], [["EVERY FALL", "Y"]]]},
+ {"img": "s2.jpg", "z": [1.02, 1.1], "cam": [[12, -8], [-12, 8]], "subj": [520, 1000, 330, 520], "motes": true, "head": [[["THE TRIGGER:", "W"]], [["DAY LENGTH", "Y"]]]},
+ {"img": "s2.jpg", "z": [1.12, 1.2], "cam": [[0, -18], [0, 10]], "subj": [520, 1000, 330, 520], "head": [[["NEW FUR GROWS", "W"]], [["NO COLOR", "Y"]]]},
+ {"img": "s3.jpg", "z": [1.0, 1.1], "cam": [[-10, 10], [10, -10]], "subj": [520, 980, 330, 480], "snow": true, "head": [[["ABOUT", "W"]], [["10 WEEKS", "Y"]]]},
+ {"img": "s1.jpg", "z": [1.1, 1.0], "cam": [[14, -6], [-14, 6]], "subj": [460, 1060, 300, 520], "sway": true, "head": [[["SPRING:", "W"]], [["BROWN AGAIN", "Y"]]]},
+ {"img": "s4.jpg", "z": [1.0, 1.12], "cam": [[0, 8], [0, -10]], "subj": [540, 1000, 320, 500], "motes": true, "head": [[["NO SNOW?", "W"]], [["EASY TO SPOT", "R"]]]}
+]}

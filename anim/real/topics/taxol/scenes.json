@@ -1,0 +1,8 @@
+{"out": "out.mp4", "music": "bright", "scenes": [
+ {"img": "s1.jpg", "z": [1.0, 1.1], "cam": [[-14, 8], [14, -6]], "subj": [400, 1300, 400, 500], "sway": true, "motes": true, "head": [[["TOBACCO PLANT", "W"]], [["MAKES A", "W"]], [["CANCER DRUG", "G"]]]},
+ {"img": "s4.jpg", "z": [1.02, 1.12], "cam": [[10, -6], [-10, 6]], "subj": [560, 1100, 450, 500], "glint": true, "head": [[["PACLITAXEL", "Y"]]]},
+ {"img": "s2.jpg", "z": [1.0, 1.1], "cam": [[0, 14], [0, -14]], "subj": [540, 1100, 400, 700], "fog": true, "head": [[["FROM YEW TREES:", "W"]], [["SLOW + COSTLY", "R"]]]},
+ {"img": "s3.jpg", "z": [1.0, 1.1], "cam": [[-10, 10], [10, -10]], "subj": [600, 700, 420, 500], "motes": true, "head": [[["20+ YEW GENES", "Y"]], [["MOVED IN", "W"]]]},
+ {"img": "s1.jpg", "z": [1.12, 1.2], "cam": [[10, -10], [-10, 10]], "subj": [400, 1300, 400, 500], "sway": true, "head": [[["AS MUCH AS", "W"]], [["YEW BARK", "Y"]]]},
+ {"img": "s4.jpg", "z": [1.14, 1.02], "cam": [[-8, 6], [8, -6]], "subj": [560, 1100, 450, 500], "glint": true, "head": [[["CHEAPER", "G"]], [["TREATMENT?", "W"]]]}
+]}
